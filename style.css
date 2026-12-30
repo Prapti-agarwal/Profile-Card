@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color:#F4E9E7 ;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+.profile-card {
+    background-color: #FFF9F6;
+    width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    border: 5px solid #DFC5C5;
+    border-radius: 15px;
+}
+
+.profile-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto;
+    object-fit: cover;
+}
+
+h1 {
+    color: 	#742F40;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    color: #742F40 ;
+    font-size: 14px;
+    font-style: italic;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+section {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #EBD8D8;
+    border: 1px solid #DFC5C5;
+    border-radius: 10px;
+}
+
+h2 {
+    color: 	#742F40;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.about p {
+    color: #343A40;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.interests ul {
+    padding-left: 22px;
+}
+
+.interests li {
+    color: #343A40;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.profile-card {
+    max-width: 500px;
+    width: 100%;
+}
